@@ -1,0 +1,6 @@
+{
+  "name": "COSMOS",
+  "description": "Cinematic interactive 3D universe explorer built with Three.js, React Three Fiber, custom GLSL shaders, and GSAP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

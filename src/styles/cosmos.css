@@ -1,0 +1,75 @@
+:root {
+  --cosmos-bg: #04060d;
+  --cosmos-surface: rgba(8, 12, 24, 0.88);
+  --cosmos-surface-elevated: rgba(13, 19, 36, 0.94);
+  --cosmos-border: rgba(148, 163, 184, 0.14);
+  --cosmos-border-strong: rgba(56, 189, 248, 0.35);
+  --cosmos-text: #f1f5f9;
+  --cosmos-text-muted: #94a3b8;
+  --cosmos-accent-blue: #38bdf8;
+  --cosmos-accent-violet: #8b5cf6;
+  --cosmos-accent-gold: #eab308;
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--cosmos-bg);
+  color: var(--cosmos-text);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.cosmos-panel {
+  background-color: var(--cosmos-surface);
+  border: 1px solid var(--cosmos-border);
+}
+
+.cosmos-panel-elevated {
+  background-color: var(--cosmos-surface-elevated);
+  border: 1px solid var(--cosmos-border);
+}
+
+.cosmos-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.cosmos-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cosmos-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+.cosmos-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
